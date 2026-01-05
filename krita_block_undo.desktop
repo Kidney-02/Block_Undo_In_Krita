@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=krita_block_undo
+X-Python-2-Compatible=false
+X-Krita-Manual=krita_block_undo.manual
+Name=Block Undo
+Comment=Adds an action to disable undo for added inconvenience

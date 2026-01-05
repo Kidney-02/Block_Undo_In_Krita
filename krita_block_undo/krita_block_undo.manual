@@ -1,0 +1,7 @@
+<html>
+<h1>Disable Undo Keybind Button</h1>
+<p>
+This plugin creates an action to disable Undo shortcut.
+Add it to toolbar in Settings > Configure Toolbar, or use it in Tools > Scripts > Block/Unblock Undo.
+</p>
+</html>
